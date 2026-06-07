@@ -1,0 +1,18 @@
+KRONOS — ÍCONES DA MARCA
+6 ícones finais do território do tempo.
+
+ÍCONES:
+  relogio_bolso · ampulheta · ponteiro · vortice · multiplicacao · precisao
+
+FORMATOS (cada ícone):
+  PNG — fundo transparente, 1000x1000px
+  SVG — vetorial, escala sem perda (ideal para web e impressão)
+
+CORES (cada ícone):
+  onix   (#150C06) — para fundos claros
+  branco (#FFFFFF) — para fundos escuros
+  creme  (#F5EFE6) — para fundos escuros, tom mais quente
+  areia  (#A89070) — para detalhes e fundos escuros
+
+USO: mantenha sempre a mesma espessura de linha. Não preencha,
+distorça ou adicione efeitos. Linha fina e leitura imediata.

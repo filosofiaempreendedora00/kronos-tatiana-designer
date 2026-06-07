@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Python (pipeline de criativos)
+.venv/
+__pycache__/
+*.pyc
+
+# Saídas de render
+out/
